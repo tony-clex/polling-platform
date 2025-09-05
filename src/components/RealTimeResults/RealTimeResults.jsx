@@ -5,7 +5,7 @@ const RealTimeResults = () => {
   return (
     <div>
       <h2>Real-Time Results</h2>
-      <p>Results will appear here.</p>
+      <p>Results wil appear here.</p>
     </div>
   );
 };
